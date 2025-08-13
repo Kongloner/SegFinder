@@ -255,7 +255,6 @@ Columns in `library_ID.final.confidence_table.xlsx`
 Intermediate files generated during analysis, located under `megahit/rdrp` folders
  
 ## Cite this article
-Xue Liu#, Jianbin Kong#, Yongtao Shan, Ziyue Yang, Jiafan Miao, Yuanfei Pan, Tianyang Luo, Zhan Xu, Zhiyuan Shi, Yingmei Wang, Qinyu Gou, Chunhui Yang, Chunmei Li, Shaochuan Li, Xu Zhang, Yanni Sun, Edward C. Holmes, Deyin Guo*, Mang Shi*. SegFinder: an automated tool for identifying complete RNA virus genome segments through co-occurrence in multiple sequenced samples, Briefings in Bioinformatics, Volume 26, Issue 4, July 2025, bbaf358, https://doi.org/10.1093/bib/bbaf358    
-\# equally contributed    
+Xue Liu#, Jianbin Kong#, Yongtao Shan, Ziyue Yang, Jiafan Miao, Yuanfei Pan, Tianyang Luo, Zhan Xu, Zhiyuan Shi, Yingmei Wang, Qinyu Gou, Chunhui Yang, Chunmei Li, Shaochuan Li, Xu Zhang, Yanni Sun, Edward C. Holmes, Deyin Guo*, Mang Shi*. SegFinder: an automated tool for identifying complete RNA virus genome segments through co-occurrence in multiple sequenced samples, Briefings in Bioinformatics, Volume 26, Issue 4, July 2025, bbaf358, https://doi.org/10.1093/bib/bbaf358      
 
   
